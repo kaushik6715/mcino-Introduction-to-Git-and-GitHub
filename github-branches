@@ -1,0 +1,23 @@
+Command 1:
+git branch -avv
+
+Output:
+
+* bug-fix-typo                7a0d6f2 [origin/bug-fix-typo] Fix typo in README
+  main                        7edbe23 [origin/main] Create forked-repo
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 7a0d6f2 Fix typo in README
+  remotes/origin/main         7edbe23 Create forked-repo
+  remotes/upstream/HEAD       -> upstream/main
+  remotes/upstream/main       ad95b0a Create close_pr.yml
+
+
+Command 2:
+git status
+
+Output:
+
+On branch bug-fix-typo
+Your branch is up to date with 'origin/bug-fix-typo'.
+
+nothing to commit, working tree clean.
